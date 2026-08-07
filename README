@@ -1,23 +1,23 @@
-# Bayesian Shear Meta-Analysis: Bazant vs. Collins
+Bayesian Shear Meta-Analysis: Bazant vs. Collins
 
 ETH Zurich: 10.3929/ethz-b-000370186
 
-## 📄 Overview
+📄 Overview
 This repository contains the complete Python implementation for the research paper:  
-**"A Bayesian Meta-Analysis of the Size Effect in Shear-Critical RC Beams: Resolving the Bazant-Collins Debate Using the ACI-DAfStb Database."**
+"A Bayesian Meta-Analysis of the Size Effect in Shear-Critical RC Beams: Resolving the Bazant-Collins Debate Using the ACI-DAfStb Database."
 
-## 🧠 The Problem
+🧠 The Problem
 For 40 years, two theories have dominated the debate on shear failure in RC beams without stirrups:
-- **Bazant's Size Effect Law (SEL)** – Fracture energy release.
-- **Collins' Modified Compression Field Theory (MCFT)** – Aggregate interlock.
+- Bazant's Size Effect Law (SEL)** – Fracture energy release.
+- Collins' Modified Compression Field Theory (MCFT) – Aggregate interlock.
 
 This code uses Bayesian Model Averaging (PyMC) to statistically decide which theory is correct for specific reinforcement ratios.
 
-## 📊 Key Results
-- **ρ < 1.8%:** Collins' MCFT dominates (>98% probability).
-- **ρ > 2.0%:** Bazant's SEL becomes competitive (50% probability at ρ = 2.2%).
+📊 Key Results
+- *ρ < 1.8%:** Collins' MCFT dominates (>98% probability).
+- *ρ > 2.0%:** Bazant's SEL becomes competitive (50% probability at ρ = 2.2%).
 
-## 🛠️ Dependencies
+🛠️ Dependencies
 - Python 3.8+
 - PyMC (>= 5.0)
 - ArviZ, Pandas, NumPy, Matplotlib
